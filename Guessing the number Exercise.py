@@ -6,12 +6,14 @@
 #      display a message letting them know how many guesses it took them
 #   2. Allow the user to keep guessing until they get it right; keep track of how many guesses it took them and display that to them.
 #
+# 
 
 import random
 
-randomNumber = random.randint(1,100)
+#I made the game very very very difficult
+randomNumber = random.randint(1,10000)
 #print(randomNumber)
-myNumber = int(input("Guess a number between 1 and 100 inclusive: "))
+myNumber = int(input("Guess a number between 1 and 10000 inclusive: "))
 if(myNumber == randomNumber): # It took only one guess
     guessFlag = True
     print("Great! You guessed at the first time.")
